@@ -1,0 +1,45 @@
+CmdCommand.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.log
+
+
+
+# venv / poetry / pipenv
+.venv/
+env/
+venv/
+
+# IDE (VS Code, PyCharm, и т.д.)
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.env
+.env.local
+docker-compose.override.yml
+/.dockerignore
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter / temp
+.ipynb_checkpoints/
+*.tmp
+*.bak
+
+# build artifacts
+dist/
+build/
+*.egg
